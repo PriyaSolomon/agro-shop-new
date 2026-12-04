@@ -1,5 +1,5 @@
 // Offline cache. Bump CACHE when you replace index.html so devices pick up the update.
-const CACHE = 'agro-shop-v1';
+const CACHE = 'agro-shop-v2';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'icons/favicon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
